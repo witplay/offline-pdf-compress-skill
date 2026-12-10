@@ -49,3 +49,9 @@ pages is worse than a rejected one.
 ## License
 
 MIT.
+
+## If you would rather not run a CLI
+
+- **Browser version, nothing to install:** [offline-tools](https://witplay.github.io/offline-tools/) — PDF merge/split/compress and image targets run in the tab with no upload.
+- **The whole offline document kit** (PDF compress/merge/split, HEIC↔JPG, image resize, single-file HTML): [offline-document-kit on Gumroad](https://witplay.gumroad.com/l/offline-document-kit).
+- **Same skill on Agensi:** [Shrink PDF to Size](https://www.agensi.io/skills/shrink-pdf-to-size).
